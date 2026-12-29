@@ -1,0 +1,18 @@
+* {
+  font-family: "IosevkaNerdFontMono";
+  font-size: 13px;
+}
+
+window#waybar {
+  background-color: #1a1b26;
+  color: #c0caf5;
+}
+
+#clock,
+#battery,
+#cpu,
+#memory,
+#backlight,
+#pulseaudio {
+  padding: 0 15px
+}

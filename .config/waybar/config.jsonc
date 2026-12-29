@@ -1,0 +1,58 @@
+{
+  "height": 25,
+  "spacing": 0,
+  "modules-center": [
+    "clock"
+  ],
+  "modules-right": [
+    "pulseaudio",
+    "cpu",
+    "memory",
+    "backlight",
+    "keyboard-state",
+    "battery",
+    "battery#bat2"
+  ],
+  "clock": {
+      "format": "{:%B (%m) %A (%d) %Y %H:%M:%S}",
+      "tooltip-format": "{:%m/%d/%Y %H:%M:%S}",
+      "interval": 1
+  },
+  "cpu": {
+    "format": "cpu freq {avg_frequency}ghz",
+    "tooltip": false,
+    "interval": 1
+  },
+  "memory": {
+    "format": "memory: {used:0.0f}/{total:0.0f}g",
+    "interval": 1
+  },
+  "backlight": {
+    "format": "backlight: {percent}%",
+    "min-brightness": 1
+  },
+  "keyboard-state": {
+    "numlock": true,
+    "capslock": true,
+    "format": "{name} {icon} ",
+    "format-icons": {
+      "locked": "true",
+      "unlocked": "false"
+    }
+  },
+  "battery": {
+    "format": "battery: {capacity}%",
+    "format-full": "battery: {capacity}%",
+    "format-charging": "battery: {capacity}% charging"
+  },
+  "battery#bat2": {
+    "bat": "BAT2"
+  },
+  "pulseaudio": {
+    "format": "sound: {volume}% {format_source}",
+    "format-muted": "mutted {format_source}",
+    "format-source": "mic: {volume}%",
+    "format-source-muted": "mutted",
+    "on-click": "pavucontrol"
+  }
+}
