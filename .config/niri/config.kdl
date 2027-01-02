@@ -71,10 +71,15 @@ cursor {
   xcursor-size 24
 }
 
+environment {
+  QT_STYLE_OVERRIDE "kvantum"
+  QT_QPA_PLATFORMTHEME "kvantum"
+}
+
 blur {
   on
-  passes 3
-  offset 3
+  passes 2
+  offset 2
   noise 0.02
   saturation 1.5
 }
